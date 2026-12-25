@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: svet-oblika
+    runtime: static
+    buildCommand: echo "Nema builda, fajlovi su spremni"
+    staticPublishPath: ./public

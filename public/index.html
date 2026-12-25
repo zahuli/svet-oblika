@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="sr-Latn"><head><meta charset="utf-8"><title>Svet oblika</title>
+<meta name="description" content="Geometrija za decu: klikni na oblik, pročitaj objašnjenje i pomeraj crtež.">
+<link rel="icon" href="ikona.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12162b);--ink:light-dark(#1b1f3b,#f3f4ff);--pap:light-dark(#fff,#1d2340);--mr:light-dark(#cfe3f3,#303a63);--ob:light-dark(#ffb52e,#e09a1c);--obs:light-dark(#ffd98a,#f5c566);--obt:light-dark(#e08a00,#a86a05);--pr:light-dark(#d81e5b,#ff6f9c);--nebo:light-dark(#8edcfb,#1b2a63);--f0:#ffb52e;--f1:#ff8a66;--f2:#7cc0ff;--f3:#f9a8cf;--f4:#b6a4ff;--f5:#ffe27a;--gb:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,b,button,.dug,text{font-family:"Baloo 2",Nunito,system-ui,sans-serif}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;font-weight:800;margin:0;outline:0}h2{font-size:30px;line-height:1.1;font-weight:800;margin:0}
+a{color:inherit}button{font-size:17px;font-weight:600;color:inherit;cursor:pointer}
+h1:focus-visible{outline:0!important}
+:focus-visible{outline:4px solid var(--pr);outline-offset:3px}
+.band{background:var(--gb);padding:clamp(28px,4vw,52px) max(16px,calc((100% - 1140px)/2))}.band p{margin:4px 0 18px}
+.dug{display:inline-flex;align-items:center;min-height:50px;padding:6px 22px;border:0;border-radius:25px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:18px}
+.ln{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.ln.t{stroke-width:3}.ln.d{stroke:var(--pr)}
+.ob{fill:var(--ob);stroke:var(--ink);stroke-width:4;stroke-linejoin:round}.sv{fill:var(--obs)}.sn{fill:var(--obt)}.tk{fill:var(--pr)}.pov{fill:var(--pr);fill-opacity:.35;stroke:var(--pr);stroke-width:3}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(16px,calc((100% - 1140px)/2));background:var(--nebo)}
+header>a:first-child{font:800 25px "Baloo 2",sans-serif;text-decoration:none}
+.uvod{background:var(--nebo);text-align:center;padding:14px 16px 0}.uvod p{margin:6px auto 0;max-width:34em}
+.grad{display:block;width:100%;height:clamp(190px,46vw,520px);background:var(--nebo)}
+.grad a{cursor:pointer}.grad a .o{transition:transform .2s;transform-box:fill-box;transform-origin:50% 100%}.grad a:hover .o,.grad a:focus-visible .o{transform:scale(1.07)}
+.grad text{font-size:19px;font-weight:600;text-anchor:middle;fill:#1b1f3b}.grad .s{fill:var(--ink)}
+@media(max-width:640px){.grad text{display:none}}
+</style>
+<header><a href="#">Svet oblika</a><a class="dug" href="#kviz">Kviz</a></header>
+<main><div id="pocetna"><div class="uvod"><h1>Pronađi oblike u gradu</h1><p>Klikni na nešto na slici ili izaberi pojam ispod.</p></div>
+<svg class="grad" viewBox="0 0 1000 440" preserveAspectRatio="xMidYMax slice" role="group" aria-label="Grad napravljen od geometrijskih oblika">
+<path d="M0 330Q180 200 400 300T800 270T1000 300V440H0Z" fill="light-dark(#5fc3e8,#24377d)"/>
+<a href="#piramida" aria-label="Piramida"><g class="o"><path d="M745 180L850 350H650Z" fill="#ffd98a"/><path d="M745 180L850 350H780Z" fill="#e08a00"/></g><text x="722" y="325">piramida</text></a>
+<path d="M0 350H1000V440H0Z" fill="light-dark(#79c74f,#2c5c31)"/>
+<a href="#krug" aria-label="Krug"><g class="o"><circle cx="185" cy="85" r="52" fill="#ffd23f"/></g><text x="185" y="92">krug</text></a>
+<g fill="light-dark(#fff,#4a5a9c)"><circle cx="585" cy="80" r="26"/><circle cx="618" cy="66" r="34"/><circle cx="655" cy="82" r="25"/><path d="M585 80H655V107H585Z"/></g>
+<a href="#kvadrat" aria-label="Kvadrat"><g class="o"><path d="M300 190H460V350H300Z" fill="#ff8a66"/><path d="M430 190H460V350H430Z" fill="#e56a45"/><path d="M322 215H366V259H322Z" fill="#fff5cf"/><path d="M344 215V259M322 237H366" stroke="#1b1f3b" stroke-width="3"/></g><text x="343" y="295">kvadrat</text></a>
+<a href="#trougao" aria-label="Trougao"><g class="o"><path d="M380 95L485 192H275Z" fill="#d81e5b"/><path d="M380 95L485 192H440Z" fill="#a91246"/></g><text x="378" y="176" style="fill:#fff">trougao</text></a>
+<a href="#pravougaonik" aria-label="Pravougaonik"><g class="o"><path d="M390 255H444V350H390Z" fill="#2f62c9"/><circle cx="434" cy="305" r="4" fill="#ffd23f"/></g><text x="417" y="376">pravougaonik</text></a>
+<a href="#valjak" aria-label="Valjak"><g class="o"><path d="M525 205V338A48 15 0 0 0 621 338V205Z" fill="#b6a4ff"/><path d="M590 205V352A48 15 0 0 0 621 338V205Z" fill="#8f79e6"/><ellipse cx="573" cy="205" rx="48" ry="15" fill="#ddd4ff"/></g><text x="566" y="285">valjak</text></a>
+<a href="#kupa" aria-label="Kupa"><g class="o"><path d="M106 300H124V352H106Z" fill="#8a5a33"/><path d="M115 150L170 305A55 14 0 0 1 60 305Z" fill="#3f9e4a"/><path d="M115 150L170 305A55 14 0 0 1 130 318Z" fill="#2c7a37"/></g><text x="112" y="290" style="fill:#fff">kupa</text></a>
+<a href="#kupa" tabindex="-1" aria-hidden="true"><g class="o"><path d="M899 310H911V352H899Z" fill="#8a5a33"/><path d="M905 200L948 314A43 11 0 0 1 862 314Z" fill="#3f9e4a"/><path d="M905 200L948 314A43 11 0 0 1 918 324Z" fill="#2c7a37"/></g></a>
+<a href="#paralelne" aria-label="Paralelne prave"><path d="M0 398H1000V432H0Z" fill="transparent"/><path d="M0 402H1000M0 428H1000" stroke="light-dark(#1b1f3b,#cfd6ff)" stroke-width="5"/><text class="s" x="860" y="421">paralelne prave</text></a>
+<a href="#lopta" aria-label="Lopta"><g class="o"><circle cx="235" cy="360" r="28" fill="#f9a8cf"/><circle cx="226" cy="350" r="10" fill="#ffe0ef"/></g><text class="s" x="180" y="386">lopta</text></a>
+<a href="#kocka" aria-label="Kocka"><g class="o"><path d="M610 334L650 318L690 334V376L650 394L610 376Z" fill="#ffb52e"/><path d="M610 334L650 318L690 334L650 351Z" fill="#ffe0a0"/><path d="M650 351L690 334V376L650 394Z" fill="#e08a00"/></g><text class="s" x="722" y="378">kocka</text></a>
+</svg>
+<style>
+.mre{display:grid;grid-template-columns:repeat(auto-fill,minmax(142px,1fr));gap:14px}
+.pl{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px 8px 12px;border-radius:22px;background:var(--pap);text-decoration:none;text-align:center;transition:transform .15s}
+a.pl:hover{transform:translateY(-4px)}.pl>svg:first-child{width:92px;height:92px;overflow:hidden}.pl b{font-size:18px;line-height:1.15}
+.pl .ok{position:absolute;top:10px;right:10px;width:24px}.ok circle{fill:var(--ink)}.ok path{fill:none;stroke:var(--bg);stroke-width:3}
+.usk{background:none;border:3px dashed var(--ink)}.usk small{font-size:15px}
+footer{padding:24px 16px;text-align:center}
+</style>
+<div id="oblasti"></div><footer>Kvačica označava pojmove koje si već otvorio ili otvorila.</footer></div>
+<style>
+.poj{padding:16px max(16px,calc((100% - 1140px)/2)) 40px;background:var(--gb);min-height:calc(100vh - 70px)}
+.put{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:8px}.put a{font-weight:800;min-height:44px;display:flex;align-items:center}
+.dva{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:var(--pap);border-radius:28px;overflow:hidden}
+.crt{padding:18px;border-right:3px solid var(--mr)}.obj{padding:26px}.obj h1{font-size:clamp(32px,4.5vw,44px);margin-bottom:12px}.obj p{margin:0 0 10px}.obj h2{font-size:22px;margin-top:18px}.obj ul{margin:6px 0 0;padding-left:22px}
+.zap{background:var(--gb);border-radius:16px;padding:12px 16px;margin-top:16px!important}.zap b{display:block;font-size:19px}.vis{display:inline-block;background:var(--ink);color:var(--bg);border-radius:12px;padding:2px 12px;font-size:15px;font-weight:800;margin-bottom:10px}
+.vr{margin:30px 0 14px}.dalje{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:24px}
+.crt svg{display:block;width:100%;max-width:max(300px,120vh);margin:auto;border-radius:14px;background:var(--pap);user-select:none;-webkit-user-select:none}.mr{fill:none;stroke:var(--mr);stroke-width:2}
+.crt text{text-anchor:middle;dominant-baseline:central;fill:var(--ink);font-size:21px;font-weight:800;pointer-events:none}.crt .mali{font-size:18px}.crt .ime{stroke:var(--pap);stroke-width:7px;paint-order:stroke}
+.dr,.dr circle{cursor:grab;touch-action:none}.dr .hv{fill:var(--pr);opacity:.16}.dr:hover .hv,.akt .hv{opacity:.35}.dr:focus{outline:0}.dr:focus-visible .hv{opacity:.5;stroke:var(--ink);stroke-width:3}
+.pr{fill:none;stroke:var(--pr);stroke-width:5}.br{fill:var(--ink);pointer-events:none}.crt .bt{fill:var(--bg);font-size:18px}
+.b0{stroke:#d81e5b}.b1{stroke:#2f7de0}.b2{stroke:#8a5cf0}.b3{stroke:#0f9a8a}.ln.b0,.ln.b1,.ln.b2,.ln.b3{stroke-width:8}
+.opc{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.opc button{min-height:46px;padding:4px 16px;border-radius:23px;border:3px solid var(--ink);background:none}.opc [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.por{margin:12px 0 0;font-weight:800;min-height:3em}
+.t3{cursor:grab;touch-action:pan-y}.st{--t:var(--ob);fill:color-mix(in srgb,var(--t) var(--sv),#3a1a00);stroke:color-mix(in srgb,var(--t) var(--sv),#3a1a00);stroke-width:1}
+.skr{fill:none;stroke:var(--ink);stroke-width:2.500;stroke-dasharray:6 7;opacity:.5}.iv{stroke:var(--pr);stroke-width:6;opacity:1}.sen{fill:#000;opacity:.14}.g1{stop-color:var(--obs)}.g2{stop-color:var(--obt)}
+.kl{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:12px;font-weight:800}.kl input{flex:1 1 180px;height:44px;accent-color:var(--pr)}
+.polje{fill:transparent;cursor:pointer}.polje:hover{fill:var(--mr)}.polje.on{fill:var(--ob);stroke:var(--ink);stroke-width:2}
+.kv{text-align:center}.kv h1{max-width:20em;margin:0 auto 20px;font-size:clamp(28px,5vw,42px)}.br-p{font-weight:800;margin:8px}.vel svg{width:min(240px,60vw);background:var(--pap);border-radius:28px;padding:18px}
+.odg{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:20px}.odg button{flex:0 1 220px;min-height:64px;padding:12px;border:4px solid transparent;border-radius:22px;background:var(--pap)}.odg svg{display:block;width:92px;margin:auto}.odg b{font-size:20px}.odg .da{border-color:var(--ink);background:var(--ink);color:var(--bg)}.odg .da svg{background:var(--pap);border-radius:12px}.odg .ne{opacity:.45;text-decoration:line-through}
+.kv .dalje{justify-content:center}.zv{display:flex;justify-content:center;gap:6px}.zv svg{width:min(64px,13vw);fill:none;stroke:var(--ink);stroke-width:1.500}.zv .pun{fill:var(--pr)}
+@media(max-width:640px){.dva{grid-template-columns:minmax(0,1fr)}.crt{border-right:0;border-bottom:3px solid var(--mr);padding:12px}.obj{display:contents}.obj>*{margin-left:20px!important;margin-right:20px!important}.obj>h1{order:-2;margin-top:18px}.obj>.vis{order:-1;justify-self:start}.obj>ul{margin-bottom:20px}.odg button{flex-basis:100%}}
+</style>
+<div id="app" hidden></div></main>
+<script src="sadrzaj.js"></script><script src="crtezi.js"></script><script src="app.js"></script>
+</body></html>
